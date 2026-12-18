@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | KINGCHARLES DRIVING ACADEMY</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="images/logo.png" alt="KingCharles Driving Academy Logo">
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+        <a href="registration.html">Register</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-heading">
+        <h1>Register With Us</h1>
+        <p>Take the first step towards becoming a confident driver.</p>
+    </section>
+
+    <section class="registration-section">
+        <h2>Student Registration Form</h2>
+        <p>Fill in your details below to get started.</p>
+
+        <form id="registrationForm">
+
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" placeholder="Enter your full name" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email address" required>
+
+            <label for="address">Home Address</label>
+            <input type="text" id="address" placeholder="Enter your address" required>
+
+            <label for="course">Choose a Driving Course</label>
+            <select id="course" required>
+                <option value="">Select a course</option>
+                <option value="Beginner Driving">Beginner Driving</option>
+                <option value="Automatic Driving">Automatic Driving</option>
+                <option value="Manual Driving">Manual Driving</option>
+                <option value="Refresher Driving">Refresher Driving</option>
+                <option value="Defensive Driving">Defensive Driving</option>
+            </select>
+
+            <label for="experience">Driving Experience</label>
+            <select id="experience" required>
+                <option value="">Select your experience</option>
+                <option value="No experience">No experience</option>
+                <option value="Little experience">Little experience</option>
+                <option value="Some driving experience">Some driving experience</option>
+            </select>
+
+            <label for="message">Additional Information</label>
+            <textarea id="message" placeholder="Write anything else you would like us to know"></textarea>
+
+            <button type="submit">Submit Registration</button>
+
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 KINGCHARLES DRIVING ACADEMY. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("registrationForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const fullname = document.getElementById("fullname").value;
+    const phone = document.getElementById("phone").value;
+    const email = document.getElementById("email").value;
+    const address = document.getElementById("address").value;
+    const course = document.getElementById("course").value;
+    const experience = document.getElementById("experience").value;
+    const message = document.getElementById("message").value;
+
+    const text = "New Student Registration"
+        + "%0AFull Name: " + encodeURIComponent(fullname)
+        + "%0APhone: " + encodeURIComponent(phone)
+        + "%0AEmail: " + encodeURIComponent(email)
+        + "%0AAddress: " + encodeURIComponent(address)
+        + "%0ACourse: " + encodeURIComponent(course)
+        + "%0ADriving Experience: " + encodeURIComponent(experience)
+        + "%0AAdditional Information: " + encodeURIComponent(message);
+
+    window.open("https://wa.me/2348106398581?text=" + text, "_blank");
+});
+</script>
+
+</body>
+</html>

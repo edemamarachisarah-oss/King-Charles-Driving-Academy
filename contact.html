@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | KINGCHARLES DRIVING ACADEMY</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="images/logo.png" alt="KingCharles Driving Academy Logo">
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+        <a href="registration.html">Register</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-heading">
+        <h1>Contact Us</h1>
+        <p>We would love to hear from you.</p>
+    </section>
+
+    <section class="contact-section">
+        <h2>Get in Touch</h2>
+        <p>
+            Have questions about our driving lessons or want to learn more?
+            Send us a message or contact us directly.
+        </p>
+
+        <div class="contact-details">
+            <h3>Email</h3>
+            <p>
+                <a href="mailto:marasarah196@gmail.com">
+                    marasarah196@gmail.com
+                </a>
+            </p>
+
+            <h3>WhatsApp</h3>
+            <p>
+                <a href="https://wa.me/2348106398581" target="_blank">
+                    contact us on Whatsapp 
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <section class="contact-form">
+        <h2>Send Us a Message</h2>
+
+        <form id="messageForm">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Write your message here" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 KINGCHARLES DRIVING ACADEMY. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("messageForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const message = document.getElementById("message").value;
+
+    const text = "Hello KingCharles Driving Academy."
+        + "%0AName: " + encodeURIComponent(name)
+        + "%0APhone: " + encodeURIComponent(phone)
+        + "%0AMessage: " + encodeURIComponent(message);
+
+    window.open("https://wa.me/2348106398581?text=" + text, "_blank");
+});
+</script>
+
+</body>
+</html>
